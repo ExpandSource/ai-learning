@@ -1,0 +1,7 @@
+﻿source,model,cpu,threads,torch_version,simultaneous,dataset,data_id,version,repeats,checked,n,scope,ms,low,high,per_s,peak_MiB
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,1,CPU,0.11964999999999999,0.0809,0.1659,8357.709987463435,
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,48,CPU,5.987399999999999,5.6136,6.9951,8016.835354243914,
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,1,GPU,0.1177,0.1141,0.4955,8496.176720475785,1.75927734375
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,1,roundtrip,0.62845,0.3062,2.3311,1591.2164850027848,1.75927734375
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,48,GPU,0.39125,0.3376,22.0717,122683.70607028755,84.376953125
+local,NVIDIA GeForce RTX 4070,"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",12,2.11.0+cu128,unknown,SUIM,bdcd09d2993e55eb,pixels-2,10,NumPy,48,roundtrip,1.5734,1.4933,2.0809,30507.181899072075,84.376953125
